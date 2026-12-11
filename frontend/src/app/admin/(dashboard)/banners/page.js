@@ -11,11 +11,7 @@ export default function AdminBannersPage() {
 
   // Banner State (Chỉ quản lý đúng 1 banner duy nhất của trang chủ)
   const [bannerId, setBannerId] = useState(null);
-<<<<<<< HEAD
   const [desktopImage, setDesktopImage] = useState('/banneruutien.png');
-=======
-  const [desktopImage, setDesktopImage] = useState('/uploads/pery-sport-hero-banner.jpg');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
   const [title, setTitle] = useState('PERY SPORT - Đỉnh Cao Thể Thao Nam');
   const [description, setDescription] = useState('Khám phá các dòng giày thể thao nam cao cấp tại PERY SPORT.');
   const [isActive, setIsActive] = useState(true);
@@ -28,22 +24,14 @@ export default function AdminBannersPage() {
       if (data.success && data.data && data.data.length > 0) {
         const b = data.data[0];
         setBannerId(b._id);
-<<<<<<< HEAD
         setDesktopImage(b.desktopImage || '/banneruutien.png');
-=======
-        setDesktopImage(b.desktopImage || '/uploads/pery-sport-hero-banner.jpg');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         setTitle(b.title || 'PERY SPORT - Đỉnh Cao Thể Thao Nam');
         setDescription(b.description || '');
         setIsActive(b.isActive !== undefined ? b.isActive : true);
       } else {
         // Mặc định ban đầu dùng ảnh trang chủ hiện tại
         setBannerId(null);
-<<<<<<< HEAD
         setDesktopImage('/banneruutien.png');
-=======
-        setDesktopImage('/uploads/pery-sport-hero-banner.jpg');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
       }
     } catch (e) {
       console.error('Lỗi tải banner:', e);
@@ -88,13 +76,8 @@ export default function AdminBannersPage() {
 
   // Khôi phục lại ảnh mặc định ban đầu
   const handleResetDefault = () => {
-<<<<<<< HEAD
     if (confirm('Khôi phục về ảnh banner mặc định (/banneruutien.png)?')) {
       setDesktopImage('/banneruutien.png');
-=======
-    if (confirm('Khôi phục về ảnh banner mặc định đã tải lên?')) {
-      setDesktopImage('/uploads/pery-sport-hero-banner.jpg');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
       showToast('Đã chuyển về ảnh banner mặc định');
     }
   };
@@ -107,13 +90,8 @@ export default function AdminBannersPage() {
       const payload = {
         title: title || 'PERY SPORT Banner',
         description,
-<<<<<<< HEAD
         desktopImage: desktopImage || '/banneruutien.png',
         mobileImage: desktopImage || '/banneruutien.png',
-=======
-        desktopImage: desktopImage || '/uploads/pery-sport-hero-banner.jpg',
-        mobileImage: desktopImage || '/uploads/pery-sport-hero-banner.jpg',
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         ctaText: 'Khám Phá Ngay',
         ctaLink: '/products',
         displayOrder: 0,
@@ -249,11 +227,7 @@ export default function AdminBannersPage() {
               className="bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold px-4 py-2.5 rounded-xl transition-colors inline-flex items-center gap-1.5"
             >
               <RotateCcw className="w-3.5 h-3.5 text-slate-500" />
-<<<<<<< HEAD
               <span>Khôi Phục Ảnh Gốc (/banneruutien.png)</span>
-=======
-              <span>Khôi Phục Banner Mặc Định Đã Tải Lên</span>
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
             </button>
           </div>
         </div>
@@ -274,11 +248,7 @@ export default function AdminBannersPage() {
                 required
                 value={desktopImage}
                 onChange={(e) => setDesktopImage(e.target.value)}
-<<<<<<< HEAD
                 placeholder="/banneruutien.png hoặc link https://..."
-=======
-                placeholder="/uploads/pery-sport-hero-banner.jpg hoặc link https://..."
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
                 className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 focus:outline-none focus:border-[#10243A] font-mono"
               />
               <p className="text-[11px] text-slate-400 mt-1">
