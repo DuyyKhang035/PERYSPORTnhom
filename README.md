@@ -121,6 +121,16 @@ cd backend
 npm run seed
 ```
 
+<<<<<<< HEAD
+=======
+Với cơ sở dữ liệu đã có sẵn, cập nhật ảnh tải lên cho các sản phẩm/biến thể màu và banner mà không cần seed lại:
+```bash
+cd backend
+npm run sync:uploads
+npm run sync:product-images
+```
+
+>>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
 ### 5. Khởi Chạy Server Development
 ```bash
 # Terminal 1

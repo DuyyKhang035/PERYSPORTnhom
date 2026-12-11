@@ -7,9 +7,15 @@ export default function HeroBanner({ initialBanners = [] }) {
   const router = useRouter();
   const [currentIndex, setCurrentIndex] = useState(0);
 
+<<<<<<< HEAD
   // Lấy ảnh banner duy nhất từ Admin, fallback về /banneruutien.png mặc định nếu chưa cài đặt
   const activeBanner = initialBanners && initialBanners.length > 0 ? initialBanners[0] : null;
   const bannerImage = activeBanner?.desktopImage || '/banneruutien.png';
+=======
+  // Lấy ảnh banner từ Admin, fallback về banner đã tải lên nếu chưa cài đặt
+  const activeBanner = initialBanners && initialBanners.length > 0 ? initialBanners[0] : null;
+  const bannerImage = activeBanner?.desktopImage || '/uploads/pery-sport-hero-banner.jpg';
+>>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
   const bannerTitle = activeBanner?.title || 'PERY SPORT Banner';
   const [routes, setRoutes] = useState([
     '/',
