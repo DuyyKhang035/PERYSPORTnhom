@@ -232,11 +232,7 @@ async function seed() {
         const c = colors[cIdx];
         const colorUploads = resolveColorImages(p.slug, c.name, uploadFiles);
         const primaryImg = colorUploads[0] || fallbackImages[cIdx];
-<<<<<<< HEAD
-        const variantGallery = [primaryImg];
-=======
         const variantGallery = colorUploads.length > 0 ? colorUploads : [primaryImg];
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         images.push(primaryImg);
 
         for (let sIdx = 0; sIdx < sizes.length; sIdx++) {
@@ -290,21 +286,13 @@ async function seed() {
     console.log(`✔ Created ${createdProducts.length} products with multi-color/size variants.`);
 
     // 6. Seed Hero Banners
-<<<<<<< HEAD
-=======
-    const heroBannerImage = '/uploads/pery-sport-hero-banner.jpg';
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
+    const heroBannerImage = '/uploads/1796965223592-Screenshot__991_.png';
     const bannersData = [
       {
         title: 'PERY SPORT - ĐỈNH CAO THỂ THAO NAM',
         description: 'Bứt phá giới hạn với bộ sưu tập giày chạy bộ và tập luyện cao cấp 2026',
-<<<<<<< HEAD
-        desktopImage: 'https://images.unsplash.com/photo-1556906781-9a412961c28c?w=1600&q=80',
-        mobileImage: 'https://images.unsplash.com/photo-1556906781-9a412961c28c?w=800&q=80',
-=======
         desktopImage: heroBannerImage,
         mobileImage: heroBannerImage,
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         ctaText: 'Khám Phá Sưu Tập',
         ctaLink: '/san-pham',
         displayOrder: 1,
@@ -313,13 +301,8 @@ async function seed() {
       {
         title: 'SIÊU SALE MÙA HÈ - GIẢM ĐẾN 30%',
         description: 'Ưu đãi cực sốc cho tất cả mẫu giày hot nhất mùa giải năm nay',
-<<<<<<< HEAD
-        desktopImage: 'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=1600&q=80',
-        mobileImage: 'https://images.unsplash.com/photo-1511556532299-8f662fc26c06?w=800&q=80',
-=======
         desktopImage: heroBannerImage,
         mobileImage: heroBannerImage,
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         ctaText: 'Săn Deal Ngay',
         ctaLink: '/san-pham?onSale=true',
         displayOrder: 2,
@@ -328,13 +311,8 @@ async function seed() {
       {
         title: 'PHONG CÁCH SNEAKER THỜI TRANG',
         description: 'Thiết kế tối giản, tinh tế - Tự tin trong từng bước chuyển động',
-<<<<<<< HEAD
-        desktopImage: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1600&q=80',
-        mobileImage: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80',
-=======
         desktopImage: heroBannerImage,
         mobileImage: heroBannerImage,
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
         ctaText: 'Xem Sản Phẩm',
         ctaLink: '/san-pham?category=thoi-trang-the-thao',
         displayOrder: 3,

@@ -3,11 +3,8 @@ require('dotenv').config({ path: path.resolve(__dirname, '..', '.env.local') });
 const mongoose = require('mongoose');
 const { listUploadFiles, resolveColorImages } = require('./lib/product-upload-images');
 
-<<<<<<< HEAD
-=======
-const HERO_BANNER_IMAGE = '/uploads/pery-sport-hero-banner.jpg';
+const HERO_BANNER_IMAGE = '/uploads/1796965223592-Screenshot__991_.png';
 
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
 async function syncProductsInDb(conn, label, uploadFiles) {
   const col = conn.db.collection('products');
   const products = await col.find({}).toArray();
@@ -27,11 +24,7 @@ async function syncProductsInDb(conn, label, uploadFiles) {
       return {
         ...variant,
         image: primaryUrl,
-<<<<<<< HEAD
-        images: [primaryUrl],
-=======
         images: urls,
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
       };
     });
 
@@ -54,8 +47,6 @@ async function syncProductsInDb(conn, label, uploadFiles) {
   console.log(`[${label}] Updated product images from /uploads/: ${updated}/${products.length} products`);
 }
 
-<<<<<<< HEAD
-=======
 async function syncBannersInDb(conn, label) {
   const result = await conn.db.collection('banners').updateMany(
     {},
@@ -71,7 +62,6 @@ async function syncBannersInDb(conn, label) {
   console.log(`[${label}] Updated banner images from uploads: ${result.modifiedCount}`);
 }
 
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
 async function main() {
   const uploadFiles = listUploadFiles();
 
@@ -85,10 +75,7 @@ async function main() {
     .asPromise();
   try {
     await syncProductsInDb(atlasConn, 'Atlas', uploadFiles);
-<<<<<<< HEAD
-=======
     await syncBannersInDb(atlasConn, 'Atlas');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
   } finally {
     await atlasConn.close();
   }
@@ -101,10 +88,7 @@ async function main() {
         .asPromise();
       try {
         await syncProductsInDb(localConn, 'Local', uploadFiles);
-<<<<<<< HEAD
-=======
         await syncBannersInDb(localConn, 'Local');
->>>>>>> b84129a (Đã thay thế ảnh sản phẩm + banner lại như mới)
       } finally {
         await localConn.close();
       }
